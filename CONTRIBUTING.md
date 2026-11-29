@@ -74,10 +74,10 @@
         </a>
     </td>
      <td align="center">
-        <a href="https://github.com/PriyatoshKumarShahi">
-            <img src="https://avatars.githubusercontent.com/u/174815858?v=4" width="100px;" alt="Neeraj Madake"/>
+        <a href="[https://github.com/PriyatoshKumarShahi](https://github.com/adilmansoori085)">
+            <img src="[https://avatars.githubusercontent.com/u/174815858?v=4](https://avatars.githubusercontent.com/u/44699958?s=400&u=484ce23379aa1c7941ceb9996b42b5e72130a00a&v=4)" width="100px;" alt="Adil Mansoori"/>
             <br />
-            <sub><b>Priyatosh Kumar</b></sub>
+            <sub><b>Adil Mansoori</b></sub>
         </a>
     </td>
      <td align="center">
