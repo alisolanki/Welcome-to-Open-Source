@@ -308,6 +308,16 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                 </a>
             </td>
             <td align="center">
+                <a href="https://github.com/vineeth2003">
+                    <img src="https://avatars.githubusercontent.com/u/94664950?s=400&u=37a3fb0de482ebefcdae1ca9346e6963a9c18d1b&v=4" width="100px;"
+                        alt="Vineeth B" />
+                    <br />
+                    <sub>
+                        <b>Vineeth B</b>
+                    </sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/RaiyanChowdhury225">
                     <img src="https://avatars.githubusercontent.com/u/214487419?v=4" width="100px;"
                         alt="Raiyan Chowdhury" />
