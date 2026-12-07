@@ -47,12 +47,13 @@
 </p>
 
 ## Contributors 🍉
-
 Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs/en/emoji-key)):
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
 <!-- prettier-ignore-start -->
 <!-- markdownlint-disable -->
+
+<!----------------------------------------   START HERE   ------------------------------------------->
 <table>
     <tbody>
         <tr>
@@ -73,6 +74,16 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     <br />
                     <sub>
                         <b>Karan Yadav</b>
+                    </sub>
+                </a>
+            </td>
+        <td align="center">
+                <a href="https://github.com/AMANOBLAZY/">
+                    <img src="https://avatars.githubusercontent.com/u/243810287?v=4" width="100px;"
+                        alt="blaze" />
+                    <br />
+                    <sub>
+                        <b>Blaze</b>
                     </sub>
                 </a>
             </td>
