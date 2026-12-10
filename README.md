@@ -338,6 +338,16 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
             </a>
         </td>
         <td align="center">
+                <a href="https://github.com/amulyaagowda123-stack">
+                    <img src="https://avatars.githubusercontent.com/u/250502127?v=4" width="100px;
+                        alt="Amulya"/>
+                    <br />
+                    <sub>
+                        <b>Amulya</b>
+                    </sub>
+                </a>
+            </td>
+        <td align="center">
                 <a href="https://www.aashikgautam.com.np/">
                     <img src="https://avatars.githubusercontent.com/u/170905532?v=4" width="100px;"
                         alt="Aashik Gautam" />
