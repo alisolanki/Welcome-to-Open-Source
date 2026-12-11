@@ -2,6 +2,8 @@ import os
 import sys
 from lxml import html
 
+import utils.transport
+import utils.session
 def get_names_from_readme(readme_path):
     with open(readme_path, "r") as file:
         readme_content = file.read()
