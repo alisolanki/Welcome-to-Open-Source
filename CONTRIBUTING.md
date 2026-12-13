@@ -87,6 +87,13 @@
             <sub><b>Sathvik Shetty
         </a>
     </td>
+         <td align="center">
+        <a href="https://github.com/JahnviArya0029">
+            <img src="https://avatars.githubusercontent.com/u/146437862?v=4" width="100px;" alt="Jahnvi Arya"/>
+            <br />
+            <sub><b>Jahnvi Arya
+        </a>
+    </td>
     
     ```
 
