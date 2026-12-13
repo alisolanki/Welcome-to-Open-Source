@@ -5511,5 +5511,14 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/Nelson-nc">
+                    <img src="https://avatars.githubusercontent.com/u/198075719?s=400&u=b9f1e8544bcb679acd010eda1bc3e8d048eba123&v=4" width="100px;" alt="Chikebe Nelson" />
+                    <br />
+                    <sub>
+                        <b>Chikebe Nelson</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
