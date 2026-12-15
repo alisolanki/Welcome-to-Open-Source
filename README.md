@@ -5511,5 +5511,15 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/AryanShah8116">
+                    <img src="https://avatars.githubusercontent.com/u/189953135?v=4" width="100px;"
+                        alt="Shah Aryan" />
+                    <br />
+                    <sub>
+                        <b>Shah Aryan</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
