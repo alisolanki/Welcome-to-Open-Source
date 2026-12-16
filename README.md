@@ -5511,5 +5511,15 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/kpal2207">
+                    <img src="https://avatars.githubusercontent.com/u/193628600?v=4" width="100px;"
+                        alt="Kanika Pal" />
+                    <br />
+                    <sub>
+                        <b>Kanika Pal</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
