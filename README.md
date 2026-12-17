@@ -5511,5 +5511,15 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center"
+                <a href="https://github.com/Pal-b7">
+                    <img src="https://avatars.githubusercontent.com/u/216915962?v=4" width="100px;"
+                        alt="Palak Bajwan" />
+                    <br />
+                    <sub>
+                        <b>Palak Bajwan</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
