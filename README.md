@@ -76,6 +76,16 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/siddhaved">
+                    <img src="https://avatars.githubusercontent.com/u/226472502?s=400&u=05bb6fc85eca2608afce31f428037264c1af524e&v=4" width="100px;"
+                        alt="Siddhaved Sonawane" />
+                    <br />
+                    <sub>
+                        <b>Siddhaved Sonawane</b>
+                    </sub>
+                </a>
+            </td>
          <td align="center">
                 <a href="https://github.com/ArpitaDeodikar01">
                     <img src="https://avatars.githubusercontent.com/u/168329514?s=400&u=4028574f0d25ecd1ca1c0e4d1f07d961c3c3622c&v=4" width="100px;"
