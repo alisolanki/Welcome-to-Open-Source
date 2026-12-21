@@ -56,13 +56,14 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
 <table>
     <tbody>
         <tr>
+        
         <td align="center">
-                <a href="https://alisolanki.com/">
-                    <img src="https://avatars.githubusercontent.com/u/55312000?v=4" width="100px;"
-                        alt="Ali Solanki" />
+                <a href="https://github.com/priyanshitamta">
+                    <img src="https://avatars.githubusercontent.com/u/228173928?v=4" width="100px;"
+                        alt="Priyanshi Tamta" />
                     <br />
                     <sub>
-                        <b>Ali Solanki</b>
+                        <b>Priyanshi Tamta</b>
                     </sub>
                 </a>
             </td>
