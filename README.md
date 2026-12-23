@@ -67,6 +67,16 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                 </a>
             </td>
         <td align="center">
+                <a href="https://sanishdalvi-portfolio.vercel.app/">
+                    <img src="https://avatars.githubusercontent.com/u/308582731?v=4" width="100px;"
+                        alt="Sanish Dalvi" />
+                    <br />
+                    <sub>
+                        <b>Sanish Dalvi</b>
+                    </sub>
+                </a>
+            </td>
+        <td align="center">
                 <a href="https://github.com/Glitch-op">
                     <img src="https://avatars.githubusercontent.com/u/200114805?v=4" width="100px;"
                         alt="Karan Yadav" />
@@ -83,16 +93,6 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     <br />
                     <sub>
                         <b>Arpita Deodikar</b>
-                    </sub>
-                </a>
-            </td>
-        <td align="center">
-                <a href="https://sanishdalvi-portfolio.vercel.app/">
-                    <img src="https://avatars.githubusercontent.com/u/308582731?v=4" width="100px;"
-                        alt="Sanish Dalvi" />
-                    <br />
-                    <sub>
-                        <b>Sanish Dalvi</b>
                     </sub>
                 </a>
             </td>
