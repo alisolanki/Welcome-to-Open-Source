@@ -5511,5 +5511,15 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/mitarthpathak">
+                    <img src="https://avatars.githubusercontent.com/u/97668137?v=4" width="100px;"
+                        alt="Mitarth Pathak" />
+                    <br />
+                    <sub>
+                        <b>Mitarth Pathak</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
