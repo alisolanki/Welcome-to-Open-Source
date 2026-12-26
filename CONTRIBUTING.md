@@ -86,6 +86,14 @@
             <br />
             <sub><b>Sathvik Shetty
         </a>
+        td align="center">
+                <a href="https://github.com/saurabhdec-tech">
+                    <img src="https://avatars.githubusercontent.com/u/329627562?v=4" width="100px;"
+                        alt="Saurabh Yadav" />
+                    <br />
+                    <sub><b>Saurabh Yadav</b>
+                </a>
+            </td>
     </td>
     
     ```
