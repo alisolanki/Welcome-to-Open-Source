@@ -5511,5 +5511,14 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/Sanasaifi786">
+                    <img src="https://avatars.githubusercontent.com/u/184926081?v=4" width="100px;" alt="Sana Saifi" />
+                    <br />
+                    <sub>
+                        <b>Sana Saifi</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
