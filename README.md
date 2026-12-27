@@ -14,7 +14,6 @@
     <li>If you're a member on the channel, you'll get priority access (<a href="https://youtube.com/AliSolanki/join">Click Here</a>)</li>
 </p>
 
-
 <p align="center">
     <a href="https://www.youtube.com/watch?v=v2X51AVgl3o">
         <img src="https://img.youtube.com/vi/v2X51AVgl3o/0.jpg"/>
@@ -5511,5 +5510,17 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+                <td align="center">
+        <a href="https://github.com/Rerishabh">
+            <img src="https://avatars.githubusercontent.com/u/184746098?s=400&u=1494c133e6aeaf76b3f40fdd6904bcb470f430e3&v=4" width="100px;"
+                alt="Rishabh Paira" />
+            <br />
+            <sub>
+                <b>Rishabh Paira</b>
+            </sub>
+        </a>
+    </td>
+
     </tbody>
+
 </table>
