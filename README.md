@@ -5511,5 +5511,15 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/singhsrj">
+                    <img src="https://avatars.githubusercontent.com/u/165886618?v=4" width="100px;"
+                        alt="Suraj Singh" />
+                    <br />
+                    <sub>
+                        <b>Suraj Singh</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
