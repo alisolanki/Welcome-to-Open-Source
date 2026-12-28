@@ -5511,5 +5511,15 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/GauravRoy092">
+                    <img src="https://avatars.githubusercontent.com/u/110665407?v=4"
+                        width="100px;" alt="Gaurav Roy" />
+                    <br />
+                    <sub>
+                        <b>Gaurav Roy</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
