@@ -5511,5 +5511,18 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+        </tr>
+        <tr>
+            <td align="center">
+                <a href="https://github.com/Atharva7475">
+                    <img src="https://avatars.githubusercontent.com/u/191325839?v=4" width="100px;"
+                        alt="Atharva Lokhande" />
+                    <br />
+                    <sub>
+                        <b>Atharva Lokhande</b>
+                    </sub>
+                </a>
+            </td>
+        </tr>
     </tbody>
 </table>
