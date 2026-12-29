@@ -5511,5 +5511,16 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+
+            <td align="center">
+                <a href="https://github.com/deeppanchal13">
+                    <img src="https://avatars.githubusercontent.com/u/237704277?v=4" width="100px;"
+                        alt="DEEP PANCHAL" />
+                    <br />
+                    <sub>
+                        <b>DEEP PANCHAL</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
