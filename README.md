@@ -1481,6 +1481,16 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                 </a>
             </td>
             <td align="center">
+                <a href="https://github.com/Aryan-Vishwakarma007">
+                    <img src="https://avatars.githubusercontent.com/u/252481762?v=4" width="100px;"
+                        alt="Aryan Vishwakarma" />
+                    <br />
+                    <sub>
+                        <b>Aryan Vishwakarma</b>
+                    </sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/Fakekeymaster">
                     <br />
                     <img src="https://avatars.githubusercontent.com/u/134098804?v=4" width="100px;"
