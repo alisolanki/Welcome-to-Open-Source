@@ -24,6 +24,13 @@
             <sub><b>Ali Solanki</b></sub>
         </a>
     </td>
+     <td align="center">
+        <a href="https://github.com/sara-upadhyay">
+            <img src="https://avatars.githubusercontent.com/u/183216820?v=4" width="100px;" alt="Sara Upadhyay"/>
+            <br />
+            <sub><b>Sara Upadhyay</b></sub>
+        </a>
+    </td>
            <td align="center">
                 <a href="https://github.com/aryanmangrule402/">
                     <img src="https://avatars.githubusercontent.com/u/132284891?v=4" width="100px;" alt="Ali Solanki"/>
