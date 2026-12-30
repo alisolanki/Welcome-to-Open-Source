@@ -72,7 +72,7 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                         alt="Rajan Prajapati" />
                     <br />
                     <sub>
-                        <b>Ali Solanki</b>
+                        <b>Rajan Prajapati</b>
                     </sub>
                 </a>
             </td>
