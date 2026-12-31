@@ -5511,5 +5511,16 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+
+            <td align="center">
+                <a href="https://github.com/samiksha2644">
+                    <img src="https://avatars.githubusercontent.com/u/185956819?v=4" width="100px;"
+                        alt="Samiksha Mote" />
+                    <br />
+                    <sub>
+                        <b>Samiksha</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
