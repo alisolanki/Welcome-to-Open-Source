@@ -86,6 +86,16 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/mk47b16">
+                    <img src="https://avatars.githubusercontent.com/u/135737628?v=4"
+                        alt="Marmik singh Barolia" />
+                    <br />
+                    <sub>
+                        <b>Marmik singh Barolia</b>
+                    </sub>
+                </a>
+            </td>
         <td align="center">
                 <a href="https://github.com/harik0812">
                     <img src="https://avatars.githubusercontent.com/u/204353327?v=4&size=64" width="100px;"
