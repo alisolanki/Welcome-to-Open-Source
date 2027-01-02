@@ -5511,5 +5511,15 @@ Thanks goes to these wonderful people ([:hugs:](https://allcontributors.org/docs
                     </sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/kparag17">
+                    <img src="https://avatars.githubusercontent.com/u/289018920?v=4" width="100px;"
+                        alt="Parag Kabara" />
+                    <br />
+                    <sub>
+                      <b>Parag Kabara</b>
+                    </sub>
+                </a>
+            </td>
     </tbody>
 </table>
